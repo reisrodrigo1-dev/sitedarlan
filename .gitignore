@@ -1,0 +1,50 @@
+# Dependências
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+
+# Build / cache do Next.js
+/.next/
+/out/
+/build
+next-env.d.ts
+
+# Produção
+/dist
+
+# Variáveis de ambiente (NUNCA versionar segredos)
+.env
+.env*.local
+.env.development
+.env.production
+
+# Logs e depuração
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Vercel
+.vercel
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.swp
+
+# Testes / cobertura
+/coverage
+*.tsbuildinfo
+
+# Documentação em markdown (a pedido: não versionar .md)
+*.md
+
+# Ferramentas locais do editor / Claude Code
+.claude/
